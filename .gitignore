@@ -11,6 +11,7 @@ coverage/
 
 # Local AI coding tool / IDE configuration
 .agent/
+.agents/
 .claude/
 .codebuddy/
 .codex/
